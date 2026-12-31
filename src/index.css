@@ -1,1 +1,6 @@
 @import 'tailwindcss';
+@theme {
+  --color-page: #dceefb;
+  --color-ink: #1b2a3a;
+  --color-accent: #1f5f99;
+}

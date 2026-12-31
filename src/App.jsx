@@ -8,14 +8,14 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <>
+    <div className='min-h-screen bg-page text-ink'>
       <Header />
       <Intro />
       <Projects />
       <Skills />
       <Contact />
       <Footer />
-    </>
+    </div>
   );
 }
 
