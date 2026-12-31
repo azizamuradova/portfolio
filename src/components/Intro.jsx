@@ -3,7 +3,11 @@ function Intro() {
     <section id='intro'>
       <h1>Aziza Makhkamova</h1>
       <p>Software Engineer | Denver, Colorado</p>
-      <p>About me........</p>
+      <p>
+        I'm a full-stack software engineer and a former translator. I speak
+        English, Russian, and Uzbek, and I build web apps with React, Node.js,
+        and PostgreSQL.
+      </p>
     </section>
   );
 }
