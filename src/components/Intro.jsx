@@ -1,7 +1,7 @@
 function Intro() {
   return (
     <section id='intro'>
-      <h1>Aziza Makhkamova</h1>
+      <h1 className='text-3xl font-bold'>Aziza Makhkamova</h1>
       <p>Software Engineer | Denver, Colorado</p>
       <p>
         I'm a full-stack software engineer and a former translator. I speak
