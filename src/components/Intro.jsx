@@ -9,11 +9,6 @@ function Intro() {
       <div className='relative px-6 text-center'>
         <h1 className='text-6xl font-light'>Aziza Makhkamova</h1>
         <p className='mt-4'>Software Engineer | Denver, Colorado</p>
-        <p className='mt-4'>
-          I'm a full-stack software engineer and a former translator. I speak
-          English, Russian, and Uzbek, and I build web apps with React, Node.js,
-          and PostgreSQL.
-        </p>
       </div>
     </section>
   );

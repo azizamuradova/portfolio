@@ -5,6 +5,9 @@ function Header() {
         <a className='mr-auto' href='#intro'>
           Aziza
         </a>
+        <a className='hover:underline' href='#about'>
+          About
+        </a>
         <a className='hover:underline' href='#projects'>
           Projects
         </a>
